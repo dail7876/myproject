@@ -1,0 +1,6 @@
+page{
+  text-align: center;
+}
+.title{
+  color:gray;
+}
